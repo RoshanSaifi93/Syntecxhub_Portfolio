@@ -1,0 +1,236 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    background-color: #121212;
+    color: #ffffff;
+}
+#header{
+    width: 100%;
+    height: 100vh;
+    /* background: url('Portfolio-Background.png'); 
+    background-position: center;
+    background-size: cover; */
+}
+.navbar{
+    width: 85%;
+    margin: auto;
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar img{
+    width: 120px;
+}
+.navbar ul{
+    list-style: none;
+    display: flex;
+}
+.navbar ul li{
+    margin: 0 15px;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+.navbar ul li a:hover{
+    color: #b42f17;
+}
+#header-content{
+    text-align: center;
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+}
+#header-content h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+}   
+#header-content p{
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+#header-content a{
+    text-decoration: none;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    padding: 10px 25px;
+    font-size: 18px;
+    transition: background-color 0.3s, color 0.3s;
+}
+#header-content a:hover{
+    background-color: #b42f17;
+    color: #ffffff;
+}
+
+.role {
+    font-size: 24px;
+    color: #b42f17;
+    letter-spacing: 1px;
+    animation: fadeSlide 2s ease forwards;
+}
+
+#about,#skills,#projects, #contact{
+    width: 85%;
+    margin: 80px auto;
+}
+#about h2,#skills h2, #projects h2, #contact h2{
+    font-size: 36px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #b42f17;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+#about p{
+    font-size: 18px;
+    line-height: 1.6;
+}
+.project-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.project-item{
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 8px;
+    width: calc(33% - 20px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+}
+.project-item:hover{
+    transform: translateY(-10px);
+}
+.project-item h3{
+    margin-bottom: 10px;
+}
+.project-item p{
+    font-size: 16px;
+    line-height: 1.4;
+}
+#contact form{
+    display: flex;
+    flex-direction: column;
+}
+#contact form input, #contact form textarea{
+    margin-bottom: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+#contact form button{
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #b42f17;
+    color: #ffffff;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+#contact form button:hover{
+    background-color: #912215;
+}
+footer{
+    text-align: center;
+    padding: 20px 0;
+    background-color: #1e1e1e;
+    margin-top: 40px;
+}
+footer p{
+    color: #888888;
+}
+footer p a{
+    color: #b42f17;
+    text-decoration: none;
+}
+footer p a:hover{
+    text-decoration: underline;
+}
+
+
+@media (max-width: 768px){
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+    .navbar ul {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 25px;
+    }
+    .navbar ul li {
+        margin: 10px 0;
+    }
+
+    #header-content h1 {
+        font-size: 30px;
+    }
+    #header-content {
+    margin-top: 50px;
+  }
+
+    .role {
+        font-size: 20px;
+    }
+
+
+    #header{
+        height: auto;
+        padding-bottom: 60px;
+    }
+    #about,#skills,#projects, #contact{
+        width: 90%;
+        margin: 40px auto;
+    }
+    #about h2, #skills h2, #projects h2, #contact h2{
+        font-size: 28px;
+    }
+    #about p{
+        font-size: 16px;
+    }
+
+
+    #skills ul {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 10px;
+        margin-top: 20px;
+        list-style: none;  
+    }
+    #skills ul li {
+        background-color: #1e1e1e;
+        padding: 10px;
+        border-radius: 5px;
+        text-align: center;
+    }
+
+    .project-list{
+        flex-direction: column;
+    }
+    .project-item{
+        width: 100%;
+    }
+
+    footer{
+        padding: 15px;
+    }
+}
+
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
